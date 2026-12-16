@@ -6,4 +6,5 @@ int main(int argc, char *argv[])
     return 0;
 }
 
-// g++ hello.cpp -o hello
+// g++ hello.cpp -o 
+//./cplusplus/file_name
